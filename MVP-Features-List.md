@@ -1,4 +1,4 @@
-## 1. New account creation, log in, log out, and demo user
+## 1. User Authentication
 * Users can sign up, log in, and log out.
 * User demo to quickly log in and test out app with pre-seeded data. (Still planning on how demo works)
 
