@@ -1,0 +1,1 @@
+![FAIRBNB_Wireframes drawio](https://user-images.githubusercontent.com/11577850/150183784-b1f17331-91dd-4b3b-a172-a3097bc3c934.png)
