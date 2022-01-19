@@ -4,8 +4,17 @@
 
 # 2. Listings
 * Users can create, edit, delete their listings.
+* Users can view their or other listings.
 * Users can upload images for their listings.
 
 # 3. Reviews
 * Users can create, edit, and delete reviews for listings.
+* Users can view their or other reviews.
+
+# 4. Bookings
+* Users can create, view, and delete their bookings for other listings.
+
+# 5. Bookings
+* Users can search for listings.
+
 
